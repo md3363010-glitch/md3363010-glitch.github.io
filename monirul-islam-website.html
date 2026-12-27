@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<meta name="theme-color" content="#050807" />
+<meta name="description" content="Monirul Islam — creator of Wow Brain Daily, ফেরার টিকিট and Kahani Wala Zone. Channels, qualifications and all contact details in one place." />
+<link rel="icon" href="data:," />
+<title>Monirul Islam — All My Channels &amp; Contact</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#050807;
+    --panel:rgba(9,15,11,.94);
+    --panel2:#0d1510;
+    --ink:#eaffef;
+    --body:#b9e7c4;
+    --muted:#82b08f;
+    --line:#1f3d2a;
+    --line-bright:#2c5c3e;
+    --green:#00ff41;
+    --green-dim:#00c853;
+    --cyan:#38bdf8;
+    --wa:#2fce73;
+    --glow:0 0 22px rgba(0,255,65,.35);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--body);
+    font-family:"JetBrains Mono","Noto Sans Bengali",ui-monospace,monospace;
+    font-size:15.5px; line-height:1.65;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  html[lang="bn"] body{line-height:1.8}
+  .bn{font-family:"Noto Sans Bengali","JetBrains Mono",sans-serif}
+  ::selection{background:var(--green);color:#04140a}
+  a{color:inherit}
+  :focus-visible{outline:2px solid var(--green);outline-offset:2px;border-radius:4px}
+
+  /* matrix rain + CRT overlay */
+  #matrix{position:fixed;inset:0;width:100%;height:100%;z-index:0;opacity:.16;pointer-events:none}
+  body::after{
+    content:"";position:fixed;inset:0;z-index:50;pointer-events:none;
+    background:
+      repeating-linear-gradient(0deg,rgba(0,0,0,.13) 0 1px,transparent 1px 3px),
+      radial-gradient(ellipse at center,transparent 55%,rgba(0,0,0,.45) 100%);
+  }
+  .wrap{position:relative;z-index:1;max-width:700px;margin:0 auto;padding:0 16px 56px}
+
+  /* top bar */
+  .topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 2px 0}
+  .path{color:var(--muted);font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .path b{color:var(--green);font-weight:700}
+  .lang{display:inline-flex;flex:none;border:1px solid var(--line);border-radius:8px;padding:3px;background:var(--panel)}
+  .lang button{
+    border:0;background:transparent;color:var(--muted);cursor:pointer;
+    font:inherit;font-weight:700;font-size:13.5px;padding:7px 13px;border-radius:5px;min-height:36px;
+  }
+  .lang button[aria-pressed="true"]{background:var(--green);color:#04140a;box-shadow:var(--glow)}
+
+  /* terminal window */
+  .term{
+    margin-top:18px;background:var(--panel);border:1px solid var(--line-bright);border-radius:12px;
+    box-shadow:0 0 44px rgba(0,255,65,.09),0 24px 60px rgba(0,0,0,.65);overflow:hidden;
+  }
+  .term-bar{
+    display:flex;align-items:center;gap:8px;padding:11px 14px;
+    background:#0b120d;border-bottom:1px solid var(--line);font-size:12.5px;color:var(--muted);
+  }
+  .dot{width:12px;height:12px;border-radius:50%;flex:none}
+  .dot.r{background:#ff5f57}.dot.y{background:#febc2e}.dot.g{background:#28c840}
+  .term-title{margin-left:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .term-title b{color:var(--body);font-weight:500}
+  .term-shell{margin-left:auto;flex:none;color:var(--green-dim)}
+  .term-body{padding:22px 20px 24px}
+  .line{margin:0 0 4px;word-break:break-word}
+  .prompt{color:var(--green);font-weight:700}
+  .cmd{color:var(--ink)}
+  .out{color:var(--body)}
+  h1{
+    margin:8px 0 2px;font-size:clamp(29px,7.4vw,46px);line-height:1.12;font-weight:800;
+    letter-spacing:1px;color:var(--green);text-shadow:var(--glow);text-transform:uppercase;
+  }
+  .rule{color:var(--green-dim);opacity:.55;white-space:nowrap;overflow:hidden;margin:0 0 14px;font-size:13px;letter-spacing:2px}
+  .role{margin:0 0 18px;color:var(--body)}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+  .chip{
+    font-size:13px;padding:6px 11px;border:1px solid var(--line);border-radius:6px;
+    background:var(--panel2);color:var(--body);
+  }
+  .chip b{color:var(--green);font-weight:800}
+  .cursor{
+    display:inline-block;width:9px;height:1.05em;background:var(--green);
+    vertical-align:text-bottom;margin-left:2px;animation:blink 1.1s steps(1) infinite;
+    box-shadow:var(--glow);
+  }
+  @keyframes blink{50%{opacity:0}}
+
+  .quick{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media(max-width:420px){.quick{grid-template-columns:1fr}}
+  .quick a{
+    display:flex;align-items:center;justify-content:center;gap:9px;min-height:52px;
+    border-radius:8px;text-decoration:none;font-weight:700;font-size:15.5px;
+    border:1.5px solid;transition:background .15s ease,color .15s ease,box-shadow .15s ease;
+  }
+  .quick .wa{color:var(--wa);border-color:var(--wa);background:rgba(47,206,115,.08)}
+  .quick .wa:hover{background:#128c4a;color:#fff;box-shadow:0 0 24px rgba(47,206,115,.4)}
+  .quick .em{color:var(--cyan);border-color:var(--cyan);background:rgba(56,189,248,.07)}
+  .quick .em:hover{background:#0369a1;color:#fff;box-shadow:0 0 24px rgba(56,189,248,.4)}
+  .quick svg{width:20px;height:20px;fill:currentColor;flex:none}
+
+  /* section headings as commands */
+  h2{font-size:clamp(17px,4.6vw,20px);font-weight:800;color:var(--ink);margin:40px 0 4px;letter-spacing:.2px;word-break:break-word}
+  h2 .prompt{margin-right:8px}
+  .sub{color:var(--muted);margin:0 0 16px;font-size:14px}
+  .sub::before{content:"// ";color:var(--green-dim)}
+
+  /* channel cards */
+  .channels{display:grid;gap:14px}
+  @media(min-width:640px){.channels{grid-template-columns:1fr 1fr}.channels .wide{grid-column:1/-1}}
+  .card{
+    display:block;text-decoration:none;color:inherit;background:var(--panel);
+    border:1px solid var(--line);border-radius:10px;padding:16px 18px 18px;
+    transition:border-color .15s ease,box-shadow .15s ease,transform .15s ease;
+  }
+  .card:hover{border-color:var(--c);box-shadow:0 0 0 1px var(--c),0 0 30px -8px var(--c);transform:translateY(-2px)}
+  .fileline{color:var(--muted);font-size:12px;margin-bottom:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .fileline .perm{color:var(--green-dim)}
+  .card .head{display:flex;align-items:center;gap:13px;margin-bottom:10px}
+  .badge{
+    width:48px;height:48px;border-radius:9px;flex:none;display:grid;place-items:center;
+    border:1.5px solid var(--c);color:var(--c);
+    background:color-mix(in srgb,var(--c) 12%,transparent);
+    font-weight:800;font-size:20px;
+  }
+  .badge svg{width:24px;height:24px;fill:currentColor}
+  .card h3{margin:0;font-size:18px;font-weight:700;line-height:1.3;color:var(--ink)}
+  .handle{color:var(--muted);font-size:12.5px;word-break:break-all}
+  .card p{margin:0 0 13px;color:var(--body);font-size:14px}
+  .meta{display:flex;flex-wrap:wrap;gap:4px 14px}
+  .tag{font-size:12.5px;color:var(--muted)}
+  .tag::before{content:"[";color:var(--green-dim)}
+  .tag::after{content:"]";color:var(--green-dim)}
+  .go{margin-top:15px;font-weight:700;font-size:14px;color:var(--c)}
+
+  /* qualifications */
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:20px;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+  .qgroup{color:var(--green);font-weight:800;font-size:14.5px;letter-spacing:.6px;margin:20px 0 8px;text-shadow:0 0 14px rgba(0,255,65,.3)}
+  .qgroup:first-child{margin-top:0}
+  .qline{display:flex;gap:10px;margin:0 0 6px;color:var(--body);font-size:14.5px}
+  .qline .tree{color:var(--green-dim);flex:none}
+  .qline b{color:var(--ink);font-weight:700}
+  .qline .when{color:var(--muted)}
+
+  /* about */
+  .about p{margin:0 0 12px;color:var(--body);font-size:15px}
+  .about b{color:var(--green);font-weight:700}
+  .config{margin-top:18px;background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:14px 16px;font-size:14px}
+  .config .chead{color:var(--cyan);margin-bottom:8px}
+  .fact{display:grid;grid-template-columns:104px 16px 1fr;gap:2px;margin:3px 0}
+  .fact .k{color:var(--green-dim)}
+  .fact .eq{color:var(--muted)}
+  .fact .v{color:var(--ink);word-break:break-word}
+  @media(max-width:380px){.fact{grid-template-columns:92px 14px 1fr}}
+
+  /* contact */
+  .contact{display:grid;gap:12px}
+  .row{
+    display:flex;align-items:center;gap:14px;background:var(--panel);border:1px solid var(--line);
+    border-radius:10px;padding:15px 17px;text-decoration:none;color:inherit;min-height:64px;
+    transition:border-color .15s ease,box-shadow .15s ease;
+  }
+  a.row:hover{border-color:var(--wa);box-shadow:0 0 0 1px var(--wa),0 0 26px -8px var(--wa)}
+  .row .ic{
+    width:44px;height:44px;border-radius:9px;flex:none;display:grid;place-items:center;
+    border:1.5px solid var(--c);color:var(--c);background:color-mix(in srgb,var(--c) 12%,transparent);
+  }
+  .row .ic svg{width:22px;height:22px;fill:currentColor}
+  .row .t{font-weight:700;font-size:15px;color:var(--ink)}
+  .row .d{color:var(--muted);font-size:13.5px;word-break:break-all}
+  .row .d a{color:var(--body);text-decoration:none}
+  .row .d a:hover{color:var(--green);text-decoration:underline}
+  .row .arrow{margin-left:auto;color:var(--green);font-weight:800;flex:none}
+  .copybtn{
+    margin-left:auto;flex:none;border:1px solid var(--line-bright);background:var(--panel2);color:var(--green);
+    font:inherit;font-weight:700;font-size:13px;padding:9px 13px;border-radius:7px;cursor:pointer;min-height:40px;
+    transition:background .15s ease,color .15s ease;
+  }
+  .copybtn:hover{background:var(--green);color:#04140a}
+  .note{color:var(--muted);font-size:13.5px;margin:14px 2px 0}
+  .note::before{content:"// ";color:var(--green-dim)}
+
+  footer{margin-top:46px;border-top:1px dashed var(--line);padding-top:18px;color:var(--muted);font-size:13.5px}
+  footer .eof{color:var(--green-dim)}
+  footer b{color:var(--ink)}
+  footer p{margin:2px 0}
+
+  @media (prefers-reduced-motion: reduce){
+    *{transition:none!important;scroll-behavior:auto}
+    .cursor{animation:none}
+  }
+  @media print{
+    #matrix{display:none}
+    body{background:#fff;color:#111}
+    body::after{display:none}
+  }
+</style>
+</head>
+<body>
+<canvas id="matrix" aria-hidden="true"></canvas>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="path"><b>~</b>/monirul-islam/profile</div>
+    <div class="lang" role="group" aria-label="Language">
+      <button id="btn-en" aria-pressed="true">[ EN ]</button>
+      <button id="btn-bn" class="bn" aria-pressed="false">[ বাংলা ]</button>
+    </div>
+  </div>
+
+  <header class="term">
+    <div class="term-bar" aria-hidden="true">
+      <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+      <span class="term-title"><b>monirul@doha</b>: ~/profile</span>
+      <span class="term-shell">bash</span>
+    </div>
+    <div class="term-body">
+      <p class="line"><span class="prompt">monirul@doha:~$</span> <span class="cmd">whoami</span></p>
+      <h1>Monirul Islam</h1>
+      <p class="rule" aria-hidden="true">============================================================</p>
+      <p class="line"><span class="prompt">monirul@doha:~$</span> <span class="cmd">cat role.txt</span></p>
+      <p class="role" data-en="Content creator from Bangladesh, living in Doha, Qatar. I make videos in three languages — English psychology, Bengali stories and Hindi stories — with new uploads every day."
+         data-bn="বাংলাদেশের কনটেন্ট ক্রিয়েটর, থাকি দোহা, কাতারে। তিন ভাষায় ভিডিও বানাই — ইংরেজিতে সাইকোলজি, বাংলায় গল্প আর হিন্দিতে গল্প — প্রতিদিন নতুন ভিডিও।"></p>
+      <div class="chips">
+        <span class="chip"><b>[3]</b> <span data-en="youtube_channels" data-bn="YouTube চ্যানেল"></span></span>
+        <span class="chip"><b>[17]</b> <span data-en="videos/day" data-bn="ভিডিও/দিন"></span></span>
+        <span class="chip"><b>[loc]</b> <span data-en="Doha, Qatar" data-bn="দোহা, কাতার"></span></span>
+      </div>
+      <p class="line"><span class="prompt">monirul@doha:~$</span> <span class="cmd">./contact --fast</span></p>
+      <div class="quick" style="margin-top:12px">
+        <a class="wa" href="https://wa.me/97431241746" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 6.99 2.9 9.83 9.83 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41"/></svg>
+          &gt; WhatsApp
+        </a>
+        <a class="em" href="mailto:md3363010@gmail.com">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          &gt; Email
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <section aria-labelledby="ch-h">
+    <h2 id="ch-h"><span class="prompt">$</span>ls -la ./channels</h2>
+    <p class="sub" data-en="Tap any channel to watch and subscribe. New videos go up every single day."
+       data-bn="যেকোনো চ্যানেলে ট্যাপ করে দেখুন আর subscribe করুন। প্রতিদিন নতুন ভিডিও আপলোড হয়।"></p>
+
+    <div class="channels">
+      <a class="card wide" style="--c:#ff5252" href="https://www.youtube.com/@WowBrainDaily" target="_blank" rel="noopener">
+        <div class="fileline"><span class="perm">drwxr-xr-x</span>&nbsp; monirul&nbsp; ./wow-brain-daily/</div>
+        <div class="head">
+          <div class="badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.51A3.02 3.02 0 0 0 .5 6.2 31.6 31.6 0 0 0 0 12a31.6 31.6 0 0 0 .5 5.8 3.02 3.02 0 0 0 2.12 2.14c1.88.51 9.38.51 9.38.51s7.5 0 9.38-.51a3.02 3.02 0 0 0 2.12-2.14A31.6 31.6 0 0 0 24 12a31.6 31.6 0 0 0-.5-5.8M9.6 15.6V8.4L15.83 12 9.6 15.6z"/></svg></div>
+          <div>
+            <h3>Wow Brain Daily</h3>
+            <div class="handle">youtube.com/@WowBrainDaily</div>
+          </div>
+        </div>
+        <p data-en="English psychology Shorts and long videos — surprising brain tricks, quizzes and everyday mind facts you can try yourself."
+           data-bn="ইংরেজিতে সাইকোলজি Shorts আর long video — অবাক করা brain trick, quiz আর নিজে try করে দেখার মতো মজার তথ্য।"></p>
+        <div class="meta">
+          <span class="tag">English</span>
+          <span class="tag" data-en="6 Shorts + 2 long daily" data-bn="প্রতিদিন ৬ Shorts + ২ long"></span>
+          <span class="tag" data-en="Psychology · Quiz · Brain tricks" data-bn="সাইকোলজি · Quiz · Brain trick"></span>
+        </div>
+        <div class="go">&gt; <span data-en="Watch on YouTube" data-bn="YouTube-এ দেখুন"></span> →</div>
+      </a>
+
+      <a class="card" style="--c:#ffb020" href="https://www.youtube.com/@FerarTicket" target="_blank" rel="noopener">
+        <div class="fileline"><span class="perm">drwxr-xr-x</span>&nbsp; monirul&nbsp; ./ferar-ticket/</div>
+        <div class="head">
+          <div class="badge bn">ফে</div>
+          <div>
+            <h3 class="bn">ফেরার টিকিট</h3>
+            <div class="handle">youtube.com/@FerarTicket</div>
+          </div>
+        </div>
+        <p data-en="Bengali animated stories — sad family tales, funny stories and twist endings, in full-length episodes."
+           data-bn="বাংলা অ্যানিমেশন গল্প — দুঃখের পারিবারিক কাহিনী, মজার গল্প আর twist-ওয়ালা শেষ, পুরো পর্ব আকারে।"></p>
+        <div class="meta">
+          <span class="tag bn">বাংলা গল্প</span>
+          <span class="tag" data-en="4 stories daily" data-bn="প্রতিদিন ৪ গল্প"></span>
+        </div>
+        <div class="go">&gt; <span data-en="Watch on YouTube" data-bn="YouTube-এ দেখুন"></span> →</div>
+      </a>
+
+      <a class="card" style="--c:#a78bfa" href="https://www.youtube.com/@KahaniWalaZoneDaily" target="_blank" rel="noopener">
+        <div class="fileline"><span class="perm">drwxr-xr-x</span>&nbsp; monirul&nbsp; ./kahani-wala-zone/</div>
+        <div class="head">
+          <div class="badge">K</div>
+          <div>
+            <h3>Kahani Wala Zone</h3>
+            <div class="handle">youtube.com/@KahaniWalaZoneDaily</div>
+          </div>
+        </div>
+        <p data-en="Hindi animated stories for the whole family — emotional tales, moral stories and entertaining Shorts."
+           data-bn="পুরো পরিবারের জন্য হিন্দি অ্যানিমেশন গল্প — আবেগের কাহিনী, শিক্ষণীয় গল্প আর মজার Shorts।"></p>
+        <div class="meta">
+          <span class="tag">Hindi</span>
+          <span class="tag" data-en="2 long + 3 Shorts daily" data-bn="প্রতিদিন ২ long + ৩ Shorts"></span>
+        </div>
+        <div class="go">&gt; <span data-en="Watch on YouTube" data-bn="YouTube-এ দেখুন"></span> →</div>
+      </a>
+
+      <a class="card wide" style="--c:#25f4ee" href="https://www.tiktok.com/@cnl_monir" target="_blank" rel="noopener">
+        <div class="fileline"><span class="perm">lrwxrwxrwx</span>&nbsp; monirul&nbsp; ./tiktok -&gt; @cnl_monir</div>
+        <div class="head">
+          <div class="badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg></div>
+          <div>
+            <h3>TikTok</h3>
+            <div class="handle">tiktok.com/@cnl_monir</div>
+          </div>
+        </div>
+        <p data-en="Short clips and story parts on TikTok — follow @cnl_monir so you don't miss the next part."
+           data-bn="TikTok-এ ছোট ক্লিপ আর গল্পের অংশ — পরের অংশ মিস না করতে @cnl_monir follow করুন।"></p>
+        <div class="go">&gt; <span data-en="Follow on TikTok" data-bn="TikTok-এ follow করুন"></span> →</div>
+      </a>
+    </div>
+  </section>
+
+  <section aria-labelledby="q-h">
+    <h2 id="q-h"><span class="prompt">$</span>cat qualifications.txt</h2>
+    <p class="sub" data-en="Work experience, skills and languages — everything in one place."
+       data-bn="কাজের অভিজ্ঞতা, দক্ষতা আর ভাষা — সব এক জায়গায়।"></p>
+    <div class="panel">
+      <div class="qgroup" data-en="[+] EXPERIENCE" data-bn="[+] অভিজ্ঞতা"></div>
+      <p class="qline"><span class="tree" aria-hidden="true">├─</span><span data-en="<b>Yummys Restaurant</b>, Barwa Village, Doha — Kitchen &amp; Service Staff <span class=&quot;when&quot;>(Aug 2026 – Present)</span>"
+         data-bn="<b>Yummys Restaurant</b>, Barwa Village, Doha — কিচেন ও সার্ভিস স্টাফ <span class=&quot;when&quot;>(আগস্ট ২০২৬ – বর্তমান)</span>"></span></p>
+      <p class="qline"><span class="tree" aria-hidden="true">├─</span><span data-en="<b>Taj Chicken Restaurant</b>, Doha — Kitchen &amp; Service Staff <span class=&quot;when&quot;>(Oct 2025 – Jul 2026)</span>"
+         data-bn="<b>Taj Chicken Restaurant</b>, Doha — কিচেন ও সার্ভিস স্টাফ <span class=&quot;when&quot;>(অক্টোবর ২০২৫ – জুলাই ২০২৬)</span>"></span></p>
+      <p class="qline"><span class="tree" aria-hidden="true">├─</span><span data-en="Retail sales &amp; customer service experience"
+         data-bn="রিটেইল সেলস ও কাস্টমার সার্ভিসের অভিজ্ঞতা"></span></p>
+      <p class="qline"><span class="tree" aria-hidden="true">└─</span><span data-en="Selected as <b>Crew Trainee</b> — McDonald's Qatar (Al Mana)"
+         data-bn="<b>Crew Trainee</b> হিসেবে নির্বাচিত — McDonald's Qatar (Al Mana)"></span></p>
+
+      <div class="qgroup" data-en="[+] CONTENT CREATION" data-bn="[+] কনটেন্ট তৈরি"></div>
+      <p class="qline"><span class="tree" aria-hidden="true">├─</span><span data-en="<b>3 YouTube channels + TikTok</b> — 17 videos published every day in English, Bengali &amp; Hindi"
+         data-bn="<b>৩টা YouTube চ্যানেল + TikTok</b> — প্রতিদিন ১৭টা ভিডিও প্রকাশ (English, বাংলা, Hindi)"></span></p>
+      <p class="qline"><span class="tree" aria-hidden="true">├─</span><span data-en="Channel management, upload scheduling &amp; audience analytics"
+         data-bn="চ্যানেল ম্যানেজমেন্ট, আপলোড শিডিউল ও দর্শক অ্যানালিটিক্স"></span></p>
+      <p class="qline"><span class="tree" aria-hidden="true">└─</span><span data-en="Viewers across the UK, USA, Australia, India &amp; Bangladesh"
+         data-bn="UK, USA, Australia, ভারত ও বাংলাদেশজুড়ে দর্শক"></span></p>
+
+      <div class="qgroup" data-en="[+] LANGUAGES" data-bn="[+] ভাষা"></div>
+      <p class="qline"><span class="tree" aria-hidden="true">└─</span><span data-en="<b>Bengali</b> (native) · <b>Hindi</b> (fluent) · <b>English</b> (conversational)"
+         data-bn="<b>বাংলা</b> (মাতৃভাষা) · <b>Hindi</b> (সাবলীল) · <b>English</b> (কথোপকথন)"></span></p>
+
+      <div class="qgroup" data-en="[+] STATUS" data-bn="[+] বর্তমান অবস্থা"></div>
+      <p class="qline"><span class="tree" aria-hidden="true">├─</span><span data-en="Based in <b>Doha, Qatar</b> · Transferable visa / NOC · Immediate joiner"
+         data-bn="থাকি <b>দোহা, কাতারে</b> · Transferable visa / NOC · সাথে সাথে যোগ দিতে পারি"></span></p>
+      <p class="qline"><span class="tree" aria-hidden="true">├─</span><span data-en="Food Handler Health Certificate — in progress"
+         data-bn="Food Handler Health Certificate — প্রক্রিয়াধীন"></span></p>
+      <p class="qline"><span class="tree" aria-hidden="true">└─</span><span data-en="Learning <b>ethical hacking</b> &amp; cybersecurity"
+         data-bn="<b>Ethical hacking</b> ও cybersecurity শিখছি"></span></p>
+    </div>
+  </section>
+
+  <section aria-labelledby="ab-h">
+    <h2 id="ab-h"><span class="prompt">$</span>cat about.md</h2>
+    <div class="panel about">
+      <p data-en="I'm <b>Monirul Islam</b>, a Bangladeshi content creator based in <b>Doha, Qatar</b>. I run three YouTube channels in three languages, reaching viewers in the UK, USA, Australia, India, Bangladesh and beyond."
+         data-bn="আমি <b>মনিরুল ইসলাম</b>, বাংলাদেশি কনটেন্ট ক্রিয়েটর, থাকি <b>দোহা, কাতারে</b>। তিন ভাষায় তিনটা YouTube চ্যানেল চালাই — দর্শক আছেন UK, USA, Australia, ভারত, বাংলাদেশসহ নানা দেশে।"></p>
+      <p data-en="Every day I publish <b>17 new videos</b>: psychology Shorts and long videos in English, full Bengali story episodes, and Hindi stories with Shorts. My goal is simple — make videos people enjoy, learn from, and come back for tomorrow."
+         data-bn="প্রতিদিন <b>১৭টা নতুন ভিডিও</b> প্রকাশ করি: ইংরেজিতে সাইকোলজি Shorts ও long video, বাংলায় পুরো গল্পের পর্ব, আর হিন্দি গল্প ও Shorts। লক্ষ্য একটাই — এমন ভিডিও বানানো যা মানুষ উপভোগ করবে, শিখবে, আর কাল আবার ফিরে আসবে।"></p>
+      <div class="config" aria-label="Profile summary">
+        <div class="chead">[profile]</div>
+        <div class="fact"><span class="k">based_in</span><span class="eq">=</span><span class="v">"<span data-en="Doha, Qatar" data-bn="দোহা, কাতার"></span>"</span></div>
+        <div class="fact"><span class="k">from</span><span class="eq">=</span><span class="v">"<span data-en="Bangladesh" data-bn="বাংলাদেশ"></span>"</span></div>
+        <div class="fact"><span class="k">languages</span><span class="eq">=</span><span class="v bn">"বাংলা · Hindi · English"</span></div>
+        <div class="fact"><span class="k">uploads</span><span class="eq">=</span><span class="v">"<span data-en="Every day" data-bn="প্রতিদিন"></span>"</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ct-h">
+    <h2 id="ct-h"><span class="prompt">$</span>./contact --all</h2>
+    <p class="sub" data-en="For sponsorship, business inquiries or anything about my channels, message me on WhatsApp or send an email — I read every message."
+       data-bn="স্পনসরশিপ, ব্যবসায়িক কাজ বা চ্যানেল নিয়ে যেকোনো বিষয়ে WhatsApp-এ মেসেজ করুন অথবা email পাঠান — আমি সব মেসেজ পড়ি।"></p>
+    <div class="contact">
+      <a class="row" style="--c:#2fce73" href="https://wa.me/97431241746" target="_blank" rel="noopener">
+        <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 6.99 2.9 9.83 9.83 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41"/></svg></div>
+        <div><div class="t">WhatsApp</div><div class="d">+974 3124 1746</div></div>
+        <span class="arrow" aria-hidden="true">&gt;</span>
+      </a>
+      <div class="row" style="--c:#38bdf8">
+        <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg></div>
+        <div>
+          <div class="t" data-en="Email (Primary)" data-bn="ইমেইল (প্রধান)"></div>
+          <div class="d"><a href="mailto:md3363010@gmail.com">md3363010@gmail.com</a></div>
+        </div>
+        <button class="copybtn" type="button" data-email="md3363010@gmail.com">[ <span data-en="copy" data-bn="কপি"></span> ]</button>
+      </div>
+      <div class="row" style="--c:#a78bfa">
+        <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg></div>
+        <div>
+          <div class="t" data-en="Email (Alternate)" data-bn="ইমেইল (বিকল্প)"></div>
+          <div class="d"><a href="mailto:monirms421@gmail.com">monirms421@gmail.com</a></div>
+        </div>
+        <button class="copybtn" type="button" data-email="monirms421@gmail.com">[ <span data-en="copy" data-bn="কপি"></span> ]</button>
+      </div>
+    </div>
+    <p class="note" data-en="Business &amp; sponsorship inquiries: please email with your brand name and what you'd like to promote, and I'll reply with details."
+       data-bn="ব্যবসা ও স্পনসরশিপের জন্য: আপনার ব্র্যান্ডের নাম আর কী প্রচার করতে চান লিখে email করুন, আমি বিস্তারিত জানিয়ে reply দেব।"></p>
+  </section>
+
+  <footer>
+    <p class="eof">// EOF</p>
+    <p><b>Monirul Islam</b> · Doha, Qatar</p>
+    <p data-en="Wow Brain Daily · ফেরার টিকিট · Kahani Wala Zone — new videos every day."
+       data-bn="Wow Brain Daily · ফেরার টিকিট · Kahani Wala Zone — প্রতিদিন নতুন ভিডিও।"></p>
+    <p style="margin-top:10px"><span class="prompt">monirul@doha:~$</span><span class="cursor" aria-hidden="true"></span></p>
+  </footer>
+</div>
+
+<script>
+(function(){
+  /* ---- language toggle ---- */
+  var nodes = document.querySelectorAll("[data-en]");
+  var btnEn = document.getElementById("btn-en");
+  var btnBn = document.getElementById("btn-bn");
+  function setLang(lang){
+    nodes.forEach(function(n){ n.innerHTML = n.getAttribute("data-" + lang); });
+    document.documentElement.lang = lang === "bn" ? "bn" : "en";
+    btnEn.setAttribute("aria-pressed", lang === "en" ? "true" : "false");
+    btnBn.setAttribute("aria-pressed", lang === "bn" ? "true" : "false");
+  }
+  btnEn.addEventListener("click", function(){ setLang("en"); });
+  btnBn.addEventListener("click", function(){ setLang("bn"); });
+  setLang("en");
+
+  /* ---- copy email buttons ---- */
+  document.querySelectorAll(".copybtn").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var email = btn.getAttribute("data-email");
+      var label = btn.querySelector("span");
+      function done(){
+        var prev = label.textContent;
+        label.textContent = document.documentElement.lang === "bn" ? "কপি হয়েছে ✓" : "copied ✓";
+        setTimeout(function(){ label.textContent = prev; }, 1800);
+      }
+      function fallback(){
+        var ta = document.createElement("textarea");
+        ta.value = email; ta.style.position = "fixed"; ta.style.opacity = "0";
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand("copy"); done(); } catch(e){}
+        document.body.removeChild(ta);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(email).then(done).catch(fallback);
+      } else { fallback(); }
+    });
+  });
+
+  /* ---- matrix rain ---- */
+  var canvas = document.getElementById("matrix");
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (canvas && !reduced){
+    var ctx = canvas.getContext("2d");
+    var chars = "アイウエオカキクケコサシスセソタチツテトナニヌネノ0123456789ABCDEF<>/\\|#$%&*+=?{}[]";
+    var fontSize = 15, columns = 0, drops = [], timer = null;
+    function resize(){
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+      columns = Math.floor(canvas.width / fontSize);
+      drops = [];
+      for (var i = 0; i < columns; i++){
+        drops[i] = Math.floor(Math.random() * (canvas.height / fontSize));
+      }
+    }
+    function draw(){
+      ctx.fillStyle = "rgba(5,8,7,0.09)";
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+      ctx.font = fontSize + "px monospace";
+      for (var i = 0; i < columns; i++){
+        var ch = chars.charAt(Math.floor(Math.random() * chars.length));
+        ctx.fillStyle = Math.random() > 0.975 ? "#c8ffd6" : "#00ff41";
+        ctx.fillText(ch, i * fontSize, drops[i] * fontSize);
+        if (drops[i] * fontSize > canvas.height && Math.random() > 0.976){
+          drops[i] = 0;
+        }
+        drops[i]++;
+      }
+    }
+    function start(){ if (!timer){ timer = setInterval(draw, 55); } }
+    function stop(){ if (timer){ clearInterval(timer); timer = null; } }
+    resize();
+    start();
+    window.addEventListener("resize", resize);
+    document.addEventListener("visibilitychange", function(){
+      if (document.hidden){ stop(); } else { start(); }
+    });
+  }
+})();
+</script>
+</body>
+</html>
