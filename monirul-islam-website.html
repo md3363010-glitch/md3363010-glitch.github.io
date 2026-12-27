@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="Monirul Islam — creator of Wow Brain Daily, ফেরার টিকিট and Kahani Wala Zone. All channels and contact details in one place." />
+<link rel="icon" href="data:," />
+<title>Monirul Islam — All My Channels &amp; Contact</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f4f5f7; --surface:#ffffff; --surface2:#eceef2;
+    --ink:#14161c; --muted:#5b606c; --line:#dde0e7;
+    --accent:#d92323; --wa:#128c4a; --mail:#1a56c4;
+    --shadow:0 10px 30px rgba(20,22,28,.08);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0e1015; --surface:#181b22; --surface2:#20242e;
+      --ink:#f2f3f6; --muted:#a6abb8; --line:#2a2f3a;
+      --accent:#ff4b4b; --wa:#2fce73; --mail:#6ea8ff;
+      --shadow:0 10px 30px rgba(0,0,0,.35);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Outfit","Noto Sans Bengali",system-ui,sans-serif;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+    -webkit-font-smoothing:antialiased;
+  }
+  .bn{font-family:"Noto Sans Bengali","Outfit",sans-serif}
+  .wrap{max-width:680px;margin:0 auto;padding:0 18px 56px}
+
+  /* language toggle */
+  .topbar{display:flex;justify-content:flex-end;padding:16px 0 0}
+  .lang{display:inline-flex;background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:3px}
+  .lang button{
+    border:0;background:transparent;color:var(--muted);cursor:pointer;
+    font:inherit;font-weight:600;font-size:14px;padding:8px 16px;border-radius:999px;min-height:36px;
+  }
+  .lang button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:var(--shadow)}
+
+  /* hero */
+  .hero{text-align:center;padding:26px 0 8px}
+  .avatar{
+    width:104px;height:104px;margin:0 auto 18px;border-radius:50%;
+    display:grid;place-items:center;font-size:38px;font-weight:800;letter-spacing:.5px;color:#fff;
+    background:conic-gradient(from 210deg,#d92323,#f59e0b 38%,#128c4a 68%,#1a56c4 100%);
+    box-shadow:var(--shadow);
+  }
+  .avatar span{background:var(--bg);width:92px;height:92px;border-radius:50%;display:grid;place-items:center;color:var(--ink)}
+  h1{font-size:clamp(32px,7vw,44px);line-height:1.08;margin:0 0 8px;font-weight:800;letter-spacing:-.5px}
+  .role{color:var(--muted);font-size:16.5px;margin:0 0 18px;line-height:1.5}
+  .pills{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+  .pill{
+    font-size:13.5px;font-weight:600;padding:7px 13px;border-radius:999px;
+    background:var(--surface);border:1px solid var(--line);color:var(--muted);
+  }
+  .pill b{color:var(--ink)}
+
+  .quick{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:26px 0 6px}
+  .quick a{
+    display:flex;align-items:center;justify-content:center;gap:9px;min-height:52px;
+    border-radius:14px;text-decoration:none;font-weight:700;font-size:16px;color:#fff;
+  }
+  .quick .wa{background:#128c4a}
+  .quick .em{background:#1a56c4}
+  .quick svg{width:21px;height:21px;fill:currentColor;flex:none}
+
+  h2{font-size:21px;font-weight:800;margin:38px 0 6px;letter-spacing:-.2px}
+  .sub{color:var(--muted);margin:0 0 16px;font-size:15px;line-height:1.55}
+
+  /* channel cards */
+  .channels{display:grid;gap:14px}
+  @media(min-width:620px){.channels{grid-template-columns:1fr 1fr}.channels .wide{grid-column:1/-1}}
+  .card{
+    display:block;text-decoration:none;color:inherit;background:var(--surface);
+    border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--shadow);
+    position:relative;overflow:hidden;transition:transform .15s ease,border-color .15s ease;
+  }
+  .card:hover{transform:translateY(-2px)}
+  .card::before{content:"";position:absolute;inset:0 auto 0 0;width:5px;background:var(--c)}
+  .card .head{display:flex;align-items:center;gap:13px;margin-bottom:10px}
+  .badge{
+    width:48px;height:48px;border-radius:13px;flex:none;display:grid;place-items:center;color:#fff;
+    background:var(--c);font-weight:800;font-size:20px;
+  }
+  .badge svg{width:24px;height:24px;fill:#fff}
+  .card h3{margin:0;font-size:18.5px;font-weight:700;line-height:1.25}
+  .handle{color:var(--muted);font-size:13.5px;font-weight:500;word-break:break-all}
+  .card p{margin:0 0 14px;color:var(--muted);font-size:14.5px;line-height:1.55}
+  .meta{display:flex;flex-wrap:wrap;gap:6px}
+  .tag{font-size:12.5px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--surface2);color:var(--muted)}
+  .go{margin-top:16px;font-weight:700;font-size:14.5px;color:var(--c);display:flex;align-items:center;gap:6px}
+
+  /* about */
+  .about{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow)}
+  .about p{margin:0 0 12px;line-height:1.65;font-size:15.5px;color:var(--muted)}
+  .about p:last-child{margin-bottom:0}
+  .about b{color:var(--ink)}
+  .facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+  @media(max-width:420px){.facts{grid-template-columns:1fr}}
+  .fact{background:var(--surface2);border-radius:13px;padding:13px 15px}
+  .fact .k{font-size:12px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);margin-bottom:3px}
+  .fact .v{font-weight:600;font-size:15px}
+
+  /* contact */
+  .contact{display:grid;gap:12px}
+  .row{
+    display:flex;align-items:center;gap:14px;background:var(--surface);border:1px solid var(--line);
+    border-radius:16px;padding:16px 18px;box-shadow:var(--shadow);text-decoration:none;color:inherit;min-height:64px;
+  }
+  .row .ic{width:44px;height:44px;border-radius:12px;flex:none;display:grid;place-items:center;color:#fff}
+  .row .ic svg{width:22px;height:22px;fill:#fff}
+  .row .t{font-weight:700;font-size:15.5px}
+  .row .d{color:var(--muted);font-size:14px;word-break:break-all}
+  .row .arrow{margin-left:auto;color:var(--muted);font-size:19px;flex:none}
+  .copybtn{
+    margin-left:auto;flex:none;border:1px solid var(--line);background:var(--surface2);color:var(--ink);
+    font:inherit;font-weight:600;font-size:13.5px;padding:9px 14px;border-radius:10px;cursor:pointer;min-height:40px;
+  }
+  .note{color:var(--muted);font-size:14px;line-height:1.6;margin:14px 2px 0}
+  footer{text-align:center;color:var(--muted);font-size:13.5px;margin-top:44px;line-height:1.7}
+  @media (prefers-reduced-motion: reduce){*{transition:none!important;scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="lang" role="group" aria-label="Language">
+      <button id="btn-en" aria-pressed="true">English</button>
+      <button id="btn-bn" class="bn" aria-pressed="false">বাংলা</button>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="avatar" aria-hidden="true"><span>MI</span></div>
+    <h1>Monirul Islam</h1>
+    <p class="role" data-en="Content creator from Bangladesh, living in Doha, Qatar. I make videos in three languages — English psychology, Bengali stories and Hindi stories — with new uploads every day."
+       data-bn="বাংলাদেশের কনটেন্ট ক্রিয়েটর, থাকি দোহা, কাতারে। তিন ভাষায় ভিডিও বানাই — ইংরেজিতে সাইকোলজি, বাংলায় গল্প আর হিন্দিতে গল্প — প্রতিদিন নতুন ভিডিও।"></p>
+    <div class="pills">
+      <span class="pill"><b>3</b> <span data-en="YouTube channels" data-bn="YouTube চ্যানেল"></span></span>
+      <span class="pill"><b>17</b> <span data-en="videos a day" data-bn="ভিডিও প্রতিদিন"></span></span>
+      <span class="pill">📍 Doha, Qatar</span>
+    </div>
+    <div class="quick">
+      <a class="wa" href="https://wa.me/97431241746" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 6.99 2.9 9.83 9.83 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41"/></svg>
+        WhatsApp
+      </a>
+      <a class="em" href="mailto:md3363010@gmail.com">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        Email
+      </a>
+    </div>
+  </header>
+
+  <section aria-labelledby="ch-h">
+    <h2 id="ch-h" data-en="My channels" data-bn="আমার চ্যানেলসমূহ"></h2>
+    <p class="sub" data-en="Tap any channel to watch and subscribe. New videos go up every single day."
+       data-bn="যেকোনো চ্যানেলে ট্যাপ করে দেখুন আর subscribe করুন। প্রতিদিন নতুন ভিডিও আপলোড হয়।"></p>
+
+    <div class="channels">
+      <a class="card wide" style="--c:#d92323" href="https://www.youtube.com/@WowBrainDaily" target="_blank" rel="noopener">
+        <div class="head">
+          <div class="badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.51A3.02 3.02 0 0 0 .5 6.2 31.6 31.6 0 0 0 0 12a31.6 31.6 0 0 0 .5 5.8 3.02 3.02 0 0 0 2.12 2.14c1.88.51 9.38.51 9.38.51s7.5 0 9.38-.51a3.02 3.02 0 0 0 2.12-2.14A31.6 31.6 0 0 0 24 12a31.6 31.6 0 0 0-.5-5.8M9.6 15.6V8.4L15.83 12 9.6 15.6z"/></svg></div>
+          <div>
+            <h3>Wow Brain Daily</h3>
+            <div class="handle">youtube.com/@WowBrainDaily</div>
+          </div>
+        </div>
+        <p data-en="English psychology Shorts and long videos — surprising brain tricks, quizzes and everyday mind facts you can try yourself."
+           data-bn="ইংরেজিতে সাইকোলজি Shorts আর long video — অবাক করা brain trick, quiz আর নিজে try করে দেখার মতো মজার তথ্য।"></p>
+        <div class="meta">
+          <span class="tag">English</span>
+          <span class="tag" data-en="6 Shorts + 2 long daily" data-bn="প্রতিদিন ৬ Shorts + ২ long"></span>
+          <span class="tag" data-en="Psychology · Quiz · Brain tricks" data-bn="সাইকোলজি · Quiz · Brain trick"></span>
+        </div>
+        <div class="go"><span data-en="Watch on YouTube" data-bn="YouTube-এ দেখুন"></span> →</div>
+      </a>
+
+      <a class="card" style="--c:#b45309" href="https://www.youtube.com/@FerarTicket" target="_blank" rel="noopener">
+        <div class="head">
+          <div class="badge bn">ফে</div>
+          <div>
+            <h3 class="bn">ফেরার টিকিট</h3>
+            <div class="handle">youtube.com/@FerarTicket</div>
+          </div>
+        </div>
+        <p data-en="Bengali animated stories — sad family tales, funny stories and twist endings, in full-length episodes."
+           data-bn="বাংলা অ্যানিমেশন গল্প — দুঃখের পারিবারিক কাহিনী, মজার গল্প আর twist-ওয়ালা শেষ, পুরো পর্ব আকারে।"></p>
+        <div class="meta">
+          <span class="tag bn">বাংলা গল্প</span>
+          <span class="tag" data-en="4 stories daily" data-bn="প্রতিদিন ৪ গল্প"></span>
+        </div>
+        <div class="go"><span data-en="Watch on YouTube" data-bn="YouTube-এ দেখুন"></span> →</div>
+      </a>
+
+      <a class="card" style="--c:#7c3aed" href="https://www.youtube.com/@KahaniWalaZoneDaily" target="_blank" rel="noopener">
+        <div class="head">
+          <div class="badge">K</div>
+          <div>
+            <h3>Kahani Wala Zone</h3>
+            <div class="handle">youtube.com/@KahaniWalaZoneDaily</div>
+          </div>
+        </div>
+        <p data-en="Hindi animated stories for the whole family — emotional tales, moral stories and entertaining Shorts."
+           data-bn="পুরো পরিবারের জন্য হিন্দি অ্যানিমেশন গল্প — আবেগের কাহিনী, শিক্ষণীয় গল্প আর মজার Shorts।"></p>
+        <div class="meta">
+          <span class="tag">Hindi</span>
+          <span class="tag" data-en="2 long + 3 Shorts daily" data-bn="প্রতিদিন ২ long + ৩ Shorts"></span>
+        </div>
+        <div class="go"><span data-en="Watch on YouTube" data-bn="YouTube-এ দেখুন"></span> →</div>
+      </a>
+
+      <a class="card wide" style="--c:#111827" href="https://www.tiktok.com/@cnl_monir" target="_blank" rel="noopener">
+        <div class="head">
+          <div class="badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg></div>
+          <div>
+            <h3>TikTok</h3>
+            <div class="handle">tiktok.com/@cnl_monir</div>
+          </div>
+        </div>
+        <p data-en="Short clips and story parts on TikTok — follow @cnl_monir so you don't miss the next part."
+           data-bn="TikTok-এ ছোট ক্লিপ আর গল্পের অংশ — পরের অংশ মিস না করতে @cnl_monir follow করুন।"></p>
+        <div class="go"><span data-en="Follow on TikTok" data-bn="TikTok-এ follow করুন"></span> →</div>
+      </a>
+    </div>
+  </section>
+
+  <section aria-labelledby="ab-h">
+    <h2 id="ab-h" data-en="About me" data-bn="আমার সম্পর্কে"></h2>
+    <div class="about">
+      <p data-en="I'm <b>Monirul Islam</b>, a Bangladeshi content creator based in <b>Doha, Qatar</b>. I run three YouTube channels in three languages, reaching viewers in the UK, USA, Australia, India, Bangladesh and beyond."
+         data-bn="আমি <b>মনিরুল ইসলাম</b>, বাংলাদেশি কনটেন্ট ক্রিয়েটর, থাকি <b>দোহা, কাতারে</b>। তিন ভাষায় তিনটা YouTube চ্যানেল চালাই — দর্শক আছেন UK, USA, Australia, ভারত, বাংলাদেশসহ নানা দেশে।"></p>
+      <p data-en="Every day I publish <b>17 new videos</b>: psychology Shorts and long videos in English, full Bengali story episodes, and Hindi stories with Shorts. My goal is simple — make videos people enjoy, learn from, and come back for tomorrow."
+         data-bn="প্রতিদিন <b>১৭টা নতুন ভিডিও</b> প্রকাশ করি: ইংরেজিতে সাইকোলজি Shorts ও long video, বাংলায় পুরো গল্পের পর্ব, আর হিন্দি গল্প ও Shorts। লক্ষ্য একটাই — এমন ভিডিও বানানো যা মানুষ উপভোগ করবে, শিখবে, আর কাল আবার ফিরে আসবে।"></p>
+      <div class="facts">
+        <div class="fact"><div class="k" data-en="Based in" data-bn="থাকি"></div><div class="v">Doha, Qatar</div></div>
+        <div class="fact"><div class="k" data-en="From" data-bn="দেশ"></div><div class="v">Bangladesh</div></div>
+        <div class="fact"><div class="k" data-en="Languages" data-bn="ভাষা"></div><div class="v bn">বাংলা · Hindi · English</div></div>
+        <div class="fact"><div class="k" data-en="Uploads" data-bn="আপলোড"></div><div class="v" data-en="Every day" data-bn="প্রতিদিন"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ct-h">
+    <h2 id="ct-h" data-en="Contact me" data-bn="যোগাযোগ করুন"></h2>
+    <p class="sub" data-en="For sponsorship, business inquiries or anything about my channels, message me on WhatsApp or send an email — I read every message."
+       data-bn="স্পনসরশিপ, ব্যবসায়িক কাজ বা চ্যানেল নিয়ে যেকোনো বিষয়ে WhatsApp-এ মেসেজ করুন অথবা email পাঠান — আমি সব মেসেজ পড়ি।"></p>
+    <div class="contact">
+      <a class="row" href="https://wa.me/97431241746" target="_blank" rel="noopener">
+        <div class="ic" style="background:#128c4a"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 6.99 2.9 9.83 9.83 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41"/></svg></div>
+        <div><div class="t">WhatsApp</div><div class="d">+974 3124 1746</div></div>
+        <span class="arrow" aria-hidden="true">›</span>
+      </a>
+      <div class="row">
+        <div class="ic" style="background:#1a56c4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg></div>
+        <div><div class="t">Email</div><div class="d"><a href="mailto:md3363010@gmail.com" style="color:inherit">md3363010@gmail.com</a></div></div>
+        <button class="copybtn" id="copy-email" type="button"><span data-en="Copy" data-bn="কপি"></span></button>
+      </div>
+    </div>
+    <p class="note" data-en="Business &amp; sponsorship inquiries: please email with your brand name and what you'd like to promote, and I'll reply with details."
+       data-bn="ব্যবসা ও স্পনসরশিপের জন্য: আপনার ব্র্যান্ডের নাম আর কী প্রচার করতে চান লিখে email করুন, আমি বিস্তারিত জানিয়ে reply দেব।"></p>
+  </section>
+
+  <footer>
+    <div><b style="color:var(--ink)">Monirul Islam</b> · Doha, Qatar</div>
+    <div data-en="Wow Brain Daily · ফেরার টিকিট · Kahani Wala Zone — new videos every day."
+         data-bn="Wow Brain Daily · ফেরার টিকিট · Kahani Wala Zone — প্রতিদিন নতুন ভিডিও।"></div>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var nodes = document.querySelectorAll("[data-en]");
+  var btnEn = document.getElementById("btn-en");
+  var btnBn = document.getElementById("btn-bn");
+  function setLang(lang){
+    nodes.forEach(function(n){ n.innerHTML = n.getAttribute("data-" + lang); });
+    document.documentElement.lang = lang === "bn" ? "bn" : "en";
+    btnEn.setAttribute("aria-pressed", lang === "en" ? "true" : "false");
+    btnBn.setAttribute("aria-pressed", lang === "bn" ? "true" : "false");
+  }
+  btnEn.addEventListener("click", function(){ setLang("en"); });
+  btnBn.addEventListener("click", function(){ setLang("bn"); });
+  setLang("en");
+
+  var copyBtn = document.getElementById("copy-email");
+  copyBtn.addEventListener("click", function(){
+    var email = "md3363010@gmail.com";
+    function done(){
+      var label = copyBtn.querySelector("span");
+      var prev = label.textContent;
+      label.textContent = document.documentElement.lang === "bn" ? "কপি হয়েছে ✓" : "Copied ✓";
+      setTimeout(function(){ label.textContent = prev; }, 1800);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(email).then(done).catch(function(){ fallback(); });
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement("textarea");
+      ta.value = email; ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); done(); } catch(e){}
+      document.body.removeChild(ta);
+    }
+  });
+})();
+</script>
+</body>
+</html>
